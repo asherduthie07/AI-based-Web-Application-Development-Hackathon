@@ -1,0 +1,32 @@
+<!-- Hero Banner -->
+<div class="hero" [style.backgroundImage]="'url(' + hero.banner + ')'">
+  <div class="hero-content">
+    <h1>{{ hero.title }}</h1>
+    <p>{{ hero.subtitle }}</p>
+    <button mat-raised-button color="accent" [routerLink]="hero.buttonLink">
+      {{ hero.buttonText }}
+    </button>
+  </div>
+</div>
+
+<!-- Categories -->
+<h2 class="section-title">Shop by Category</h2>
+<div class="categories">
+  <mat-card class="category-card" *ngFor="let cat of categories">
+    <img mat-card-image [src]="cat.image" alt="{{ cat.name }}">
+    <mat-card-title>{{ cat.name }}</mat-card-title>
+    <mat-card-subtitle>{{ cat.description }}</mat-card-subtitle>
+  </mat-card>
+</div>
+
+<!-- Featured Deals -->
+<h2 class="section-title">Featured Deals</h2>
+<div class="featured">
+  <mat-card class="featured-card" *ngFor="let deal of featured">
+    <img mat-card-image [src]="deal.image" alt="{{ deal.title }}">
+    <mat-card-title>{{ deal.title }}</mat-card-title>
+    <button mat-stroked-button color="primary" [routerLink]="deal.link">
+      Shop Now
+    </button>
+  </mat-card>
+</div>

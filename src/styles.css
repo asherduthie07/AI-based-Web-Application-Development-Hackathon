@@ -1,0 +1,12 @@
+/* You can add global styles to this file, and also import other style files */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+body {
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top left, #c7b3e3, #0b0519);
+  color: #321853;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}

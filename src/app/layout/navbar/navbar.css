@@ -1,0 +1,15 @@
+.spacer {
+  flex: 1 1 auto;
+}
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top left, #472575, #c1bdcb);
+  color: #321853;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}

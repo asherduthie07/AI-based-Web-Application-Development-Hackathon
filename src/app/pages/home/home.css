@@ -1,0 +1,54 @@
+/* Hero Banner */
+.hero {
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  border-radius: 10px;
+}
+
+/* Section Title */
+.section-title {
+  margin: 40px 20px 20px;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+/* Categories */
+.categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.category-card img {
+  height: 150px;
+  object-fit: cover;
+}
+
+/* Featured Deals */
+.featured {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+.featured-card {
+  flex: 1 1 300px;
+  transition: transform 0.2s;
+}
+
+.featured-card:hover {
+  transform: translateY(-5px);
+}
